@@ -6,45 +6,81 @@ I'm a Computer Science student at **Helwan University**, passionate about Backen
 
 I enjoy solving problems, exploring software design principles, and building backend applications. I'm particularly interested in writing clean, maintainable code and understanding the fundamentals behind every implementation.
 
-Currently focusing on strengthening my skills in **Java, Object-Oriented Programming, Data Structures & Algorithms, and Backend Engineering**, while continuously learning and improving through practical projects.
+Currently, I'm focusing on strengthening my skills in **Java, Object-Oriented Programming, Data Structures & Algorithms, and Backend Engineering** through continuous learning and practical projects.
 
-- 🌍 Based in Cairo, Egypt
 - 🎓 Computer Science Student at Helwan University
-- 💻 Focused on Java Backend Development
-- ✉️ Contact: [eng.maiahmedabdo@gmail.com](mailto\:eng.maiahmedabdo@gmail.com)
-
-### What I'm Interested In
-
-- Backend Development with Java
-- Object-Oriented Programming and Software Design
-- Data Structures & Algorithms
-- Problem Solving and Competitive Programming
-- Building maintainable and well-structured applications
-
-### Collaboration
-
-👥 **I'm looking to collaborate on:** Java Backend Projects, Spring Boot Applications, Problem Solving, and Open-Source Contributions.
-
-💬 **Ask me about:** Java, OOP, Data Structures & Algorithms, Problem Solving, and Backend Development.
-
-### Technical Skills
-
-\<p align="left">   \<a href="[https://www.oracle.com/java/](https://www.oracle.com/java/)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg)" alt="Java" width="40" height="40" />\</a>   \<a href="[https://spring.io/projects/spring-boot](https://spring.io/projects/spring-boot)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/spring-boot-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/spring-boot-colored.svg)" alt="Spring Boot" width="40" height="40" />\</a>   \<a href="[https://isocpp.org/](https://isocpp.org/)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg)" alt="C++" width="40" height="40" />\</a>   \<a href="[https://www.python.org/](https://www.python.org/)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg)" alt="Python" width="40" height="40" />\</a>   \<a href="[https://en.cppreference.com/w/c](https://en.cppreference.com/w/c)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg)" alt="C" width="40" height="40" />\</a>   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)">\<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg)" alt="VS Code" width="40" height="40" />\</a> \</p>
-
-### Featured Projects
-
-\<p align="center">   \<a href="[https://github.com/Mai712193737/clinic-appointment-management-system](https://github.com/Mai712193737/clinic-appointment-management-system)">     \<img width="49%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Mai712193737&repo=clinic-appointment-management-system&bg_color=0D1117&title_color=8B5CF6&text_color=E6EDF3&icon_color=60A5FA&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Mai712193737\&repo=clinic-appointment-management-system\&bg_color=0D1117\&title_color=8B5CF6\&text_color=E6EDF3\&icon_color=60A5FA\&hide_border=true)" />   \</a>   \<a href="[https://github.com/Mai712193737/Runtime-Error-Team](https://github.com/Mai712193737/Runtime-Error-Team)">     \<img width="49%" src="[https://github-readme-stats.vercel.app/api/pin/?username=Mai712193737&repo=Runtime-Error-Team&bg_color=0D1117&title_color=8B5CF6&text_color=E6EDF3&icon_color=60A5FA&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Mai712193737\&repo=Runtime-Error-Team\&bg_color=0D1117\&title_color=8B5CF6\&text_color=E6EDF3\&icon_color=60A5FA\&hide_border=true)" />   \</a> \</p>
-
-### GitHub Statistics
-
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Mai712193737&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=E6EDF3&icon_color=60A5FA](https://github-readme-stats.vercel.app/api?username=Mai712193737\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=8B5CF6\&text_color=E6EDF3\&icon_color=60A5FA)" alt="GitHub Stats" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mai712193737&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=E6EDF3](https://github-readme-stats.vercel.app/api/top-langs/?username=Mai712193737\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=8B5CF6\&text_color=E6EDF3)" alt="Top Languages" /> \</p>
-
-### Connect With Me
-
-\<p align="left">   \<a href="[https://github.com/Mai712193737](https://github.com/Mai712193737)">     \<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg)" width="32" height="32" alt="GitHub" />   \</a>   \<a href="[https://www.linkedin.com/in/mai-ahmed-161889330](https://www.linkedin.com/in/mai-ahmed-161889330)">     \<img src="[https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg](https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg)" width="32" height="32" alt="LinkedIn" />   \</a> \</p>
+- 💻 Aspiring Java Backend Developer
+- 🌍 Based in Cairo, Egypt
+- ✉️ Email: [eng.maiahmedabdo@gmail.com](mailto:eng.maiahmedabdo@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<i>Learning, building, and improving — one commit at a time.\</i>
-\</p>
+### 🎯 Areas of Interest
+
+- Java Backend Development
+- Object-Oriented Programming (OOP)
+- Software Design Principles
+- Data Structures & Algorithms
+- Problem Solving & Competitive Programming
+- Writing Clean and Maintainable Code
+
+### 🤝 Collaboration
+
+I'm looking to collaborate on:
+- Java Backend Projects
+- Spring Boot Applications
+- Problem Solving
+- Open-Source Contributions
+
+You can ask me about:
+- Java and OOP
+- Data Structures & Algorithms
+- Problem Solving
+- Backend Development Fundamentals
+
+---
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+**Backend & Development**
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+### 🚀 Featured Projects
+
+**1. Clinic Appointment Management System**
+
+A backend-focused project for managing clinic appointments.
+
+[View Repository](https://github.com/Mai712193737/clinic-appointment-management-system)
+
+**2. Runtime Error Team | ICPC & Problem Solving**
+
+A collaborative problem-solving repository focused on competitive programming and algorithmic challenges.
+
+[View Repository](https://github.com/Mai712193737/Runtime-Error-Team)
+
+---
+
+### 📊 GitHub
+
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Mai712193737-181717?style=for-the-badge&logo=github)](https://github.com/Mai712193737)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mai-ahmed-161889330)
+
+---
+
+<p align="center">
+  <i>Learning, building, and improving — one commit at a time.</i>
+</p>
